@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="../css/Style.css">
+</head>
+<body>
+    <main>
+        <section aria-labelledby="cadastro">
+            <article>
+
+                <h2 id="cadastro">Cadastro</h2>
+
+                <form id="formCadastro">
+
+                    <div>
+                        <label for="nome">Nome Completo</label><br>
+                        <input
+                            type="text"
+                            id="nome"
+                            name="nome"
+                            placeholder="Digite seu nome"
+                            required>
+                    </div>
+
+                    <br>
+
+                    <div>
+                        <label for="email-cadastro">E-mail</label><br>
+                        <input
+                            type="email"
+                            id="email-cadastro"
+                            name="email"
+                            placeholder="Digite seu e-mail"
+                            required>
+                    </div>
+
+                    <br>
+
+                    <div>
+                        <label for="senha-cadastro">Senha</label><br>
+                        <input
+                            type="password"
+                            id="senha-cadastro"
+                            name="senha"
+                            placeholder="Crie uma senha"
+                            required>
+                    </div>
+
+                    <br>
+
+                    <div>
+                        <label for="confirmar">Confirmar Senha</label><br>
+                        <input
+                            type="password"
+                            id="confirmar"
+                            name="confirmar"
+                            placeholder="Repita a senha"
+                            required>
+                    </div>
+
+                    <br>
+
+                    <button type="submit">Cadastrar</button>
+                    <p id="mensagem"></p>
+                    <a href="Login.html">Já tem uma conta? Faça login aqui.</a>
+                    <a href="index.html">Voltar para a página inicial</a>
+
+                </form>
+
+                <h3>Usuários cadastrados</h3>
+                <ul id="listaUsuarios">
+                    
+                </ul>
+
+            </article>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Sistema de Usuários</p>
+    </footer>
+    <script src="../Script/Script.js"></script>
+</body>
+</html>
